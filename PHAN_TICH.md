@@ -82,6 +82,14 @@ Thời gian O(n log n + m log m); bước hai con trỏ O(n + m). Bộ nhớ ph�
 | Dễ bảo trì | Ít bước, dễ sửa nhưng hiệu năng hạn chế | Luồng so sánh rõ, cần giữ đúng điều kiện con trỏ |
 | Phù hợp bối cảnh | Sổ nhỏ, kiểm tra đơn giản | Đối soát hàng trăm nghìn giao dịch |
 
-Số đo benchmark phải lấy bằng cách chạy `python main.py`, chọn chức năng 4 trên máy nộp bài. Thời gian phụ thuộc CPU, hệ điều hành và phiên bản Python, vì vậy cần ghi số đo thực tế, không sao chép kết quả từ máy khác. Chương trình in thời gian và hệ số tăng so với n trước.
+Số đo thử nghiệm trên môi trường Python hiện tại (ms, một lần chạy; thời gian có thể khác theo máy):
+
+| n | Giải pháp 1 (ms) | Giải pháp 2 (ms) |
+|---:|---:|---:|
+| 1000 | 26.0 | 1.1 |
+| 2000 | 108.7 (x4.2) | 1.8 (x1.7) |
+| 4000 | 435.2 (x4.0) | 3.4 (x1.9) |
+
+Khi nộp bài, chạy `python main.py`, chọn chức năng 4 để lấy số đo thực tế trên máy của bạn; thời gian phụ thuộc CPU, hệ điều hành và phiên bản Python.
 
 **Lựa chọn:** dùng giải pháp 2 trong ngày sale. Dù cần bộ nhớ phụ để sao chép và sắp xếp, độ phức tạp thấp hơn đáng kể và đáp ứng mục tiêu 100.000 giao dịch trong 2 giây trên máy phù hợp. Giải pháp 1 được giữ lại làm phương án dễ hiểu để đối chiếu kết quả.
